@@ -25,6 +25,16 @@ semantic models that finance and operations teams actually trust.
   product/country/team profitability, margin outliers, data-quality flags,
   and a plain-English [live dashboard](https://pranshushrivastava10.github.io/Awesome_Chocolates_Sales/dashboard/).
 
+- **[Diwali Sales Analysis](https://github.com/pranshushrivastava10/Sales_Analysis)** —
+  ₹10.62 Cr Diwali sales by customer, category, state and occupation (Python + SQL),
+  with a plain-English [live dashboard](https://pranshushrivastava10.github.io/Sales_Analysis/dashboard/).
+- **[Music Store SQL Analysis](https://github.com/pranshushrivastava10/Music_Store_Analyst)** —
+  11 SQL business questions with verified answers (Prague best city, Rock top genre),
+  [live dashboard](https://pranshushrivastava10.github.io/Music_Store_Analyst/dashboard/).
+- **[Diabetes Prediction ML](https://github.com/pranshushrivastava10/Diabetes-Prediction)** —
+  Leakage-free cross-validated models (ROC-AUC 0.835), model card and plain-English
+  [risk dashboard](https://pranshushrivastava10.github.io/Diabetes-Prediction/dashboard/).
+
 ### What I work with
 `Power BI` `DAX` `Power Query` `SQL Server / T-SQL` `Python (pandas)` `Microsoft Fabric`
 `SSAS semantic models (MDX, DMV, XMLA)` `Excel`
