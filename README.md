@@ -20,6 +20,11 @@ semantic models that finance and operations teams actually trust.
   4 branches and 6 departments. Notebook also on
   [Kaggle](https://www.kaggle.com/code/pranshushrivas/healthcare-revenue-patient-operations-analytics).
 
+- **[Awesome Chocolates Sales Analytics](https://github.com/pranshushrivastava10/Awesome_Chocolates_Sales)** —
+  Power BI + Python + SQL sales analysis ($43.56M revenue, 7,617 shipments):
+  product/country/team profitability, margin outliers, data-quality flags,
+  and a plain-English [live dashboard](https://pranshushrivastava10.github.io/Awesome_Chocolates_Sales/dashboard/).
+
 ### What I work with
 `Power BI` `DAX` `Power Query` `SQL Server / T-SQL` `Python (pandas)` `Microsoft Fabric`
 `SSAS semantic models (MDX, DMV, XMLA)` `Excel`
