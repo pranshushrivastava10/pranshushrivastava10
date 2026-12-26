@@ -12,7 +12,7 @@ semantic models that finance and operations teams actually trust.
   Next-day, 30-day and volatility forecasting on 10+ years of PayPal (PYPL)
   data: Ridge, Random Forest, Gradient Boosting and an MLP neural network,
   walk-forward validated against honest baselines, plus an interactive
-  plain-English dashboard for non-technical readers. Notebook also on
+  plain-English [live dashboard](https://pranshushrivastava10.github.io/paypal-fintech-forecasting-ml/dashboard/) for non-technical readers. Notebook also on
   [Kaggle](https://www.kaggle.com/code/pranshushrivas/paypal-fintech-forecasting-with-ml-and-ai).
 - **[Healthcare Revenue & Patient Operations Analytics](https://github.com/pranshushrivastava10/healthcare-revenue-operations-analytics)** —
   SQL + Python + Power BI-ready KPI model: collection rate, revenue leakage
