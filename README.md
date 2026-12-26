@@ -7,6 +7,8 @@ I build decision-ready BI for multi-location operations: revenue-cycle and
 patient-operations analytics in UAE healthcare, executive dashboards, and
 semantic models that finance and operations teams actually trust.
 
+🌐 **Portfolio website:** https://pranshushrivastava10.github.io/Pranshu-Shrivastava/
+
 ### Featured projects
 - **[PayPal Fintech Forecasting with ML & AI](https://github.com/pranshushrivastava10/paypal-fintech-forecasting-ml)** —
   Next-day, 30-day and volatility forecasting on 10+ years of PayPal (PYPL)
