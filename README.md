@@ -1,7 +1,7 @@
 # Hi, I'm Pranshu Shrivastava 👋
 
 **Senior Data Analyst — Power BI · SQL · Python · Microsoft Fabric**
-Kochi, India · Open to UAE / Europe / remote roles and BI consulting
+Kochi, India · Open to remote roles and BI consulting
 
 I build decision-ready BI for multi-location operations: revenue-cycle and
 patient-operations analytics in UAE healthcare, executive dashboards, and
